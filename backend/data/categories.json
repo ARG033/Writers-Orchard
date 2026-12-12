@@ -1,0 +1,70 @@
+{
+  "categories": [
+    {
+      "id": "science-nature",
+      "name": "Science & Nature",
+      "description": "Biology, ecology, physics, earth sciences, and natural phenomena.",
+      "sample_topics": [
+        "Mycorrhizal networks in forest ecosystems",
+        "How circadian rhythms regulate cellular repair",
+        "Bioluminescence in deep-sea organisms"
+      ]
+    },
+    {
+      "id": "history-civilization",
+      "name": "History & Civilization",
+      "description": "Historical eras, ancient societies, cultural shifts, and primary milestones.",
+      "sample_topics": [
+        "The printing press and the spread of literacy",
+        "Water engineering in ancient Mesopotamia",
+        "The Silk Road as an exchange of ideas"
+      ]
+    },
+    {
+      "id": "literature-philosophy",
+      "name": "Literature & Philosophy",
+      "description": "Literary movements, ethics, epistemology, and classic essays.",
+      "sample_topics": [
+        "Stoic perspectives on attention and tranquility",
+        "How epistolary novels shaped early fiction",
+        "The concept of slow reading in modern scholarship"
+      ]
+    },
+    {
+      "id": "technology-computing",
+      "name": "Technology & Computing",
+      "description": "Computer science history, natural language processing, and human-centered tools.",
+      "sample_topics": [
+        "Information retrieval from card catalogs to vector search",
+        "How early hypertext envisioned personal knowledge",
+        "Evaluating factual grounding in language models"
+      ]
+    },
+    {
+      "id": "arts-culture",
+      "name": "Arts & Culture",
+      "description": "Visual arts, architecture, music, and creative traditions.",
+      "sample_topics": [
+        "Botanical illustration as both art and science",
+        "Acoustic design in classical amphitheaters",
+        "Wabi-sabi aesthetics in Japanese craft"
+      ]
+    },
+    {
+      "id": "economics-society",
+      "name": "Economics & Society",
+      "description": "Civic institutions, urban design, public goods, and behavioral patterns.",
+      "sample_topics": [
+        "The tragedy of the commons and community stewardship",
+        "How public libraries strengthen civic resilience",
+        "The attention economy and cognitive fatigue"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "description": "Custom or cross-disciplinary topics outside predefined categories.",
+      "sample_topics": []
+    }
+  ]
+}
